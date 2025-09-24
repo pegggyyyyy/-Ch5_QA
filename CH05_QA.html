@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>電腦網路（CH05）學生引導問題｜中英對照</title>
+  <style>
+    :root { --fg:#111; --muted:#555; --bg:#fff; --card:#f6f7f9; --accent:#2563eb; }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,"Noto Sans","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.6;}
+    header{position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid #e5e7eb;z-index:10}
+    .wrap{max-width:980px;margin:0 auto;padding:20px}
+    h1{font-size:clamp(22px,3vw,30px);margin:8px 0 12px}
+    nav{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+    nav a{padding:6px 10px;border-radius:999px;background:#eef2ff;border:1px solid #e0e7ff;text-decoration:none;color:#1e40af;font-size:14px}
+    section{background:var(--card);border:1px solid #e5e7eb;border-radius:16px;padding:18px 18px;margin:14px 0}
+    h2{margin:0 0 10px;font-size:clamp(18px,2.4vw,24px)}
+    h3{margin:12px 0 6px;font-size:clamp(15px,2vw,18px);color:var(--muted)}
+    ul{margin:4px 0 12px 22px}
+    li{margin:6px 0}
+    .en{display:block;color:var(--muted);margin-top:2px}
+    .top-link{display:inline-block;margin-top:6px;font-size:13px;color:var(--accent);text-decoration:none}
+    footer{color:#777;font-size:12px;padding:20px 0 40px}
+  </style>
+</head>
+<body>
+  <header id="top">
+    <div class="wrap">
+      <h1>電腦網路（CH05）學生引導問題｜中英對照</h1>
+      <nav>
+        <a href="#5-1">5-1 目的</a>
+        <a href="#5-2">5-2 架構</a>
+        <a href="#5-3">5-3 傳輸媒介</a>
+        <a href="#5-4">5-4 OSI / TCP-IP</a>
+        <a href="#5-5">5-5 網路設備</a>
+        <a href="#5-6">5-6 電信網路</a>
+        <a href="#5-7">5-7 Wi‑Fi / 無線</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="5-1">
+      <h2>5-1 電腦網路的目的 (Purpose of Computer Network)</h2>
+
+      <h3>基本理解類 (Basic Understanding)</h3>
+      <ul>
+        <li>為什麼電腦網路最早是為軍事與研究而設計？ <span class="en">Why was the computer network originally designed for military and research purposes?</span></li>
+        <li>電腦網路的「資訊交換」有什麼特點？ <span class="en">What are the key features of information exchange in computer networks?</span></li>
+        <li>封包交換（packet switching）的優點是什麼？ <span class="en">What are the advantages of packet switching?</span></li>
+      </ul>
+
+      <h3>應用與生活類 (Application & Daily Life)</h3>
+      <ul>
+        <li>你覺得現今網路上最常見的「資源共享」是什麼？ <span class="en">What kind of resource sharing is most common on the Internet today?</span></li>
+        <li>你平常最常使用的網路服務是什麼？為什麼？ <span class="en">Which online service do you use the most, and why?</span></li>
+        <li>網際網路的普及對你的生活帶來了哪些改變？ <span class="en">How has the popularization of the Internet changed your daily life?</span></li>
+      </ul>
+
+      <h3>進階思考類 (Advanced Thinking)</h3>
+      <ul>
+        <li>如果沒有網路，你的學習方式會有什麼不同？ <span class="en">How would your learning style be different if there were no Internet?</span></li>
+        <li>你覺得「娛樂用途」（如遊戲、影音）是否已經超過了「資訊交換」的原始目的？ <span class="en">Do you think entertainment purposes (such as games and videos) have overtaken information exchange as the main use of the Internet?</span></li>
+        <li>對未來的你來說，網路最重要的功能會是什麼？ <span class="en">What do you think will be the most important function of the Internet for you in the future?</span></li>
+      </ul>
+
+      <a class="top-link" href="#top">↑ 回到導覽</a>
+    </section>
+
+    <section id="5-2">
+      <h2>5-2 電腦網路的架構 (Network Architecture)</h2>
+
+      <h3>基本理解類 (Basic Understanding)</h3>
+      <ul>
+        <li>為什麼匯流排（Bus）架構容易發生碰撞？ <span class="en">Why does the bus topology often lead to collisions?</span></li>
+        <li>環形（Ring）架構的資料傳輸方式有什麼特點？ <span class="en">What are the key features of data transmission in a ring topology?</span></li>
+        <li>星狀（Star）架構的優點與缺點是什麼？ <span class="en">What are the advantages and disadvantages of the star topology?</span></li>
+      </ul>
+
+      <h3>應用與生活類 (Application & Daily Life)</h3>
+      <ul>
+        <li>在校園網路或公司網路中，哪一種架構最常被使用？為什麼？ <span class="en">Which network topology is most commonly used in campus or company networks, and why?</span></li>
+        <li>你是否曾經遇過網路「塞車」或「斷線」？可能跟架構有關嗎？ <span class="en">Have you ever experienced network congestion or disconnection? Could it be related to the network architecture?</span></li>
+        <li>你能舉出一個點對點（Peer-to-Peer, P2P）應用的例子嗎？ <span class="en">Can you give an example of a peer-to-peer (P2P) application?</span></li>
+      </ul>
+
+      <h3>進階思考類 (Advanced Thinking)</h3>
+      <ul>
+        <li>為什麼 Mesh 架構適合用在大型網路（例如 Internet）？ <span class="en">Why is the mesh topology suitable for large-scale networks such as the Internet?</span></li>
+        <li>如果學校要建立一個新網路，你會建議使用哪種架構？為什麼？ <span class="en">If your school were to set up a new network, which topology would you recommend and why?</span></li>
+        <li>你覺得未來的網路架構會朝向更集中（Centralized）還是更分散（Decentralized）？ <span class="en">Do you think future network architectures will be more centralized or more decentralized?</span></li>
+      </ul>
+
+      <a class="top-link" href="#top">↑ 回到導覽</a>
+    </section>
+
+    <section id="5-3">
+      <h2>5-3 傳輸媒介 (Transmission Media)</h2>
+
+      <h3>基本理解類 (Basic Understanding)</h3>
+      <ul>
+        <li>電話線傳輸有哪些限制？ <span class="en">What are the limitations of using telephone lines for data transmission?</span></li>
+        <li>雙絞線（Twisted Pair）的傳輸速率大約是多少？ <span class="en">What is the approximate transmission speed of twisted pair cables?</span></li>
+        <li>光纖的特性是什麼？ <span class="en">What are the main characteristics of optical fiber?</span></li>
+      </ul>
+
+      <h3>應用與生活類 (Application & Daily Life)</h3>
+      <ul>
+        <li>在你家中或學校的網路環境中，主要使用哪一種傳輸媒介？ <span class="en">Which type of transmission medium is mainly used in your home or school network?</span></li>
+        <li>為什麼 Wi‑Fi 能取代部分有線網路？ <span class="en">Why can Wi‑Fi replace some wired networks?</span></li>
+        <li>你是否曾經遇過「訊號太弱」的情況？這可能和什麼傳輸媒介有關？ <span class="en">Have you ever experienced weak signals? Which transmission medium might cause this?</span></li>
+      </ul>
+
+      <h3>進階思考類 (Advanced Thinking)</h3>
+      <ul>
+        <li>為什麼光纖被認為是未來網路的主流？ <span class="en">Why is optical fiber considered the mainstream medium for future networks?</span></li>
+        <li>無線電頻率在不同國家的規劃不同，這會帶來什麼問題？ <span class="en">What problems may arise from different radio frequency allocations across countries?</span></li>
+        <li>如果要在一個偏遠山區建立網路，你會選擇哪種傳輸媒介？為什麼？ <span class="en">If you had to set up a network in a remote mountain area, which transmission medium would you choose and why?</span></li>
+      </ul>
+
+      <a class="top-link" href="#top">↑ 回到導覽</a>
+    </section>
+
+    <section id="5-4">
+      <h2>5-4 OSI 與 TCP/IP 模型 (OSI & TCP/IP Models)</h2>
+
+      <h3>基本理解類 (Basic Understanding)</h3>
+      <ul>
+        <li>為什麼 OSI 模型有七層，而 TCP/IP 只有四層？ <span class="en">Why does the OSI model have seven layers while TCP/IP only has four?</span></li>
+        <li>你能舉出一個應用層（Application Layer）的常見協定嗎？ <span class="en">Can you give an example of a common Application Layer protocol?</span></li>
+        <li>在 OSI 模型中，哪一層負責「封裝與拆解資料」？ <span class="en">In the OSI model, which layer is responsible for encapsulating and decapsulating data?</span></li>
+      </ul>
+
+      <h3>應用與生活類 (Application & Daily Life)</h3>
+      <ul>
+        <li>你每天使用的應用程式（例如網頁、電子郵件）對應 OSI 的哪一層？ <span class="en">Which OSI layer corresponds to the applications you use daily (e.g., web browsing, email)?</span></li>
+        <li>為什麼學習 OSI 模型有助於理解網路問題？ <span class="en">Why does learning the OSI model help in troubleshooting network problems?</span></li>
+        <li>如果傳輸速度變慢，可能是哪一層出了問題？ <span class="en">If the transmission speed slows down, which layer might be causing the problem?</span></li>
+      </ul>
+
+      <h3>進階思考類 (Advanced Thinking)</h3>
+      <ul>
+        <li>為什麼在實務上常用 TCP/IP 模型，而不是 OSI 模型？ <span class="en">Why is the TCP/IP model more commonly used in practice than the OSI model?</span></li>
+        <li>如果要向一位不懂網路的人解釋「封裝」，你會怎麼形容？ <span class="en">How would you explain “encapsulation” to someone unfamiliar with networking?</span></li>
+        <li>你認為在未來的新型網路協定中，是否還需要這樣的「分層模型」？ <span class="en">Do you think future networking protocols will still need layered models?</span></li>
+      </ul>
+
+      <a class="top-link" href="#top">↑ 回到導覽</a>
+    </section>
+
+    <section id="5-5">
+      <h2>5-5 常見的網路設備 (Common Network Devices)</h2>
+
+      <h3>基本理解類 (Basic Understanding)</h3>
+      <ul>
+        <li>Hub、Switch、Router 的主要差異是什麼？ <span class="en">What are the main differences between a Hub, a Switch, and a Router?</span></li>
+        <li>網路卡（NIC, Network Interface Card）的功能是什麼？ <span class="en">What is the function of a Network Interface Card (NIC)?</span></li>
+        <li>防火牆（Firewall）在網路中扮演什麼角色？ <span class="en">What role does a firewall play in a network?</span></li>
+      </ul>
+
+      <h3>應用與生活類 (Application & Daily Life)</h3>
+      <ul>
+        <li>你在家裡或學校有看到過哪些網路設備？ <span class="en">Which network devices have you seen at home or school?</span></li>
+        <li>你使用 Wi‑Fi 時，無線基地台（Wireless AP）是如何幫助你連線的？ <span class="en">How does a wireless access point (AP) help you connect when using Wi‑Fi?</span></li>
+        <li>你是否曾遇過網路不穩定的狀況？可能是哪個設備出問題？ <span class="en">Have you ever experienced unstable Internet connections? Which device might be the cause?</span></li>
+      </ul>
+
+      <h3>進階思考類 (Advanced Thinking)</h3>
+      <ul>
+        <li>為什麼 Switch 被認為比 Hub 更有效率？ <span class="en">Why is a switch considered more efficient than a hub?</span></li>
+        <li>Router 除了路由選擇，還有哪些進階功能？ <span class="en">Besides routing, what advanced functions can a router perform?</span></li>
+        <li>你覺得在未來的網路設備中，哪一種設備可能會被整合或淘汰？ <span class="en">Which network devices do you think might be integrated or replaced in the future?</span></li>
+      </ul>
+
+      <a class="top-link" href="#top">↑ 回到導覽</a>
+    </section>
+
+    <section id="5-6">
+      <h2>5-6 電信網路 (Telecommunication Networks)</h2>
+
+      <h3>基本理解類 (Basic Understanding)</h3>
+      <ul>
+        <li>電路交換（Circuit Switching）和封包交換（Packet Switching）有什麼差別？ <span class="en">What is the difference between circuit switching and packet switching?</span></li>
+        <li>1G、2G、3G、4G、5G 的主要差異是什麼？ <span class="en">What are the main differences among 1G, 2G, 3G, 4G, and 5G?</span></li>
+        <li>為什麼 4G LTE 被稱為「全 IP 網路」？ <span class="en">Why is 4G LTE called an “All-IP Network”?</span></li>
+      </ul>
+
+      <h3>應用與生活類 (Application & Daily Life)</h3>
+      <ul>
+        <li>你平常最常使用的是哪一代行動網路？為什麼？ <span class="en">Which generation of mobile networks do you use most often, and why?</span></li>
+        <li>你是否注意過不同地區的網路速度差異？ <span class="en">Have you noticed differences in mobile network speed in different areas?</span></li>
+        <li>你有使用過 VoIP（網路電話，如 LINE Call、Skype）嗎？和傳統電話有什麼不同？ <span class="en">Have you ever used VoIP services (e.g., LINE Call, Skype)? How is it different from traditional phone calls?</span></li>
+      </ul>
+
+      <h3>進階思考類 (Advanced Thinking)</h3>
+      <ul>
+        <li>你覺得 6G 的最大特點可能會是什麼？ <span class="en">What do you think will be the most important feature of 6G?</span></li>
+        <li>為什麼低軌衛星（LEO satellites）對未來電信網路發展很重要？ <span class="en">Why are Low Earth Orbit (LEO) satellites important for the future of telecommunication networks?</span></li>
+        <li>如果要在海上或沙漠中提供網路服務，哪一種技術最適合？為什麼？ <span class="en">If you had to provide Internet service in the ocean or desert, which technology would be the most suitable, and why?</span></li>
+      </ul>
+
+      <a class="top-link" href="#top">↑ 回到導覽</a>
+    </section>
+
+    <section id="5-7">
+      <h2>5-7 Wi‑Fi 與其他無線技術 (Wi‑Fi and Other Wireless Technologies)</h2>
+
+      <h3>基本理解類 (Basic Understanding)</h3>
+      <ul>
+        <li>Wi‑Fi 的 ad‑hoc 模式和 infrastructure 模式有什麼差別？ <span class="en">What is the difference between Wi‑Fi ad‑hoc mode and infrastructure mode?</span></li>
+        <li>藍牙（Bluetooth）的主要用途是什麼？ <span class="en">What are the main uses of Bluetooth?</span></li>
+        <li>RFID 和 NFC 的差異是什麼？ <span class="en">What is the difference between RFID and NFC?</span></li>
+      </ul>
+
+      <h3>應用與生活類 (Application & Daily Life)</h3>
+      <ul>
+        <li>你日常生活中用過哪些藍牙裝置？ <span class="en">What Bluetooth devices have you used in your daily life?</span></li>
+        <li>你有使用過「非接觸式支付」（例如悠遊卡、信用卡感應支付）嗎？它用的是什麼技術？ <span class="en">Have you ever used contactless payment (e.g., EasyCard, credit card tap)? Which technology does it use?</span></li>
+        <li>你是否曾經在公共場所使用過 Wi‑Fi？有遇過什麼問題嗎？ <span class="en">Have you ever used public Wi‑Fi? What problems did you encounter?</span></li>
+      </ul>
+
+      <h3>進階思考類 (Advanced Thinking)</h3>
+      <ul>
+        <li>為什麼 Wi‑Fi 需要不同的標準（如 802.11n, 802.11ac, 802.11ax）？ <span class="en">Why does Wi‑Fi have different standards (e.g., 802.11n, 802.11ac, 802.11ax)?</span></li>
+        <li>你覺得藍牙和 Wi‑Fi 在未來會互相取代還是並存？ <span class="en">Do you think Bluetooth and Wi‑Fi will replace each other or coexist in the future?</span></li>
+        <li>未來無線技術最大的挑戰會是什麼？ <span class="en">What do you think will be the biggest challenge for wireless technologies in the future?</span></li>
+      </ul>
+
+      <a class="top-link" href="#top">↑ 回到導覽</a>
+    </section>
+
+    <footer class="wrap">
+      本頁面僅包含問題清單，方便複製到 Google 文件或製作 QR code。
+    </footer>
+  </main>
+</body>
+</html>
